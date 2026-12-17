@@ -1,0 +1,21 @@
+﻿=== CVNP1606-W15 Evidence Report ===
+Generated : 2026-12-16 21:44:22
+Host      : CVNP1606-LAB
+
+[WINDOWS UPDATE POLICY (registry)]
+  No Windows Update GPO policy registry path found.
+
+[RECENT WINDOWS UPDATES (last 30 days)]
+  No hotfixes installed in last 30 days.
+
+[WINDOWS UPDATE SERVICE]
+  wuauserv Status  : Running
+  wuauserv StartType: Manual
+
+[REQUIRED FILES]
+  patch-strategy-memo.md : FOUND (5539 bytes)
+  remote-actions-checklist.md : FOUND (2525 bytes)
+  rollout-health-summary.md : FOUND (3697 bytes)
+  README.md : FOUND (0 bytes)
+
+Commit this file (evidence-report.txt) to your GitHub repo under week15-update-management/.
