@@ -1,0 +1,121 @@
+﻿=== CVNP1606-W16 Evidence Report (Capstone) ===
+Generated : 2026-12-17 02:17:04
+Host      : CVNP1606-LAB
+
+[HEALTH-REPORT.PS1]
+  health-report.ps1 : FOUND
+  Running health-report.ps1 output below:
+  ------------------------------------------------------------
+  === OS VERSION ===
+  
+  
+  WindowsProductName : Windows 10 Pro
+  WindowsVersion     : 2009
+  OsArchitecture     : 64-bit
+  
+  
+  
+  
+  === DEFENDER STATUS ===
+  
+  
+  AntivirusEnabled          : True
+  RealTimeProtectionEnabled : True
+  AMRunningMode             : Normal
+  
+  
+  
+  
+  === FIREWALL PROFILES ===
+  
+  
+  Name    : Domain
+  Enabled : True
+  
+  Name    : Private
+  Enabled : True
+  
+  Name    : Public
+  Enabled : True
+  
+  
+  
+  
+  === LOCAL ADMINISTRATORS ===
+  
+  
+  Name            : AzureAD\BobbyMoeller
+  PrincipalSource : AzureAD
+  
+  Name            : CVNP1606-LAB\acme.com
+  PrincipalSource : Local
+  
+  Name            : CVNP1606-LAB\Administrator
+  PrincipalSource : Local
+  
+  Name            : S-1-12-1-1453087491-1154070799-585644954-3826577592
+  PrincipalSource : AzureAD
+  
+  Name            : S-1-12-1-3060310613-1276924133-514599610-803761766
+  PrincipalSource : AzureAD
+  
+  
+  
+  
+  === BITLOCKER STATUS ===
+  BitLocker Drive Encryption: Configuration Tool version 10.0.26100
+  Copyright (C) 2013 Microsoft Corporation. All rights reserved.
+  
+  Volume C: []
+  [OS Volume]
+  
+      Size:                 62.95 GB
+      BitLocker Version:    None
+      Conversion Status:    Fully Decrypted
+      Percentage Encrypted: 0.0%
+      Encryption Method:    None
+      Protection Status:    Protection Off
+      Lock Status:          Unlocked
+      Identification Field: None
+      Key Protectors:       None Found
+  
+  
+  === DISK SPACE ===
+  
+  
+  Used : 35830886400
+  Free : 31763464192
+  
+  
+  
+  
+  === RECENT CRITICAL EVENTS (last 7 days) ===
+  
+  TimeCreated           LevelDisplayName ProviderName
+  -----------           ---------------- ------------
+  12/17/2026 2:16:15 AM Error            TPM         
+  12/17/2026 2:16:15 AM Error            TPM         
+  12/17/2026 2:16:15 AM Error            TPM         
+  12/17/2026 2:16:15 AM Error            TPM         
+  12/17/2026 2:14:01 AM Error            TPM         
+  
+  
+  ------------------------------------------------------------
+
+[HEALTH-REPORT-OUTPUT.TXT]
+  health-report-output.txt : FOUND (3746 bytes)
+
+[TICKET-EVIDENCE FOLDER]
+  ticket-evidence/ : FOUND (3 file(s))
+    cloud
+    local
+    security
+
+[REQUIRED FILES]
+  health-report.ps1 : FOUND (1264 bytes)
+  health-report-output.txt : FOUND (3746 bytes)
+  ai-validation.md : FOUND (3029 bytes)
+  portfolio-defense-notes.md : FOUND (2901 bytes)
+  README.md : FOUND (2570 bytes)
+
+Commit this file (evidence-report.txt) to your GitHub repo under week16-audit-package/.

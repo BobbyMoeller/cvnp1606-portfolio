@@ -1,0 +1,1 @@
+This comes from week 12, I created a Windows config profile using the Settings Catalog. This shows my skill to look at and deploy cloud-based endpoint configuration policies using Intune group assignments.

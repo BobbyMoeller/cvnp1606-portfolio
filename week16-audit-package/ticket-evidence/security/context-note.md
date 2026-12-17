@@ -1,0 +1,1 @@
+This comes from week 14, I ran Get-MpComputerStatus in PowerShell to see Microsoft Defender's status, exported the output to defender-status.txt. This shows that I can audit a endpoint's security settings via PowerShell and translate that into compliance evidence for security reviews.
